@@ -12,7 +12,7 @@ newest version and `.deb` hashes (x86_64 and aarch64).
 As a flake input in the NixOS config:
 
 ```nix
-inputs.claude-desktop.url = "git+https://git.ashisgreat.xyz/penal-colony/claude-desktop-nix";
+inputs.claude-desktop.url = "github:ashisgreat22/claude-desktop-nix";
 inputs.claude-desktop.inputs.nixpkgs.follows = "nixpkgs";
 
 # in the module list
